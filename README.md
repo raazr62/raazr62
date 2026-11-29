@@ -17,7 +17,7 @@
 
 - 🔭 I’m currently working on **I learn Tutors - A Web App**
 - 🌱 I’m learning **Generative AI**
-- 💬 Ask me about **Django, DRF, FastAPI, AI Integration, Authentication, Stripe, Paymob, SSL Commerce, Firebase**
+- 💬 Ask me about **Django, DRF, FastAPI, AI Integration, Authentication, Stripe, Paymob, SSL Commerce**
 - ⚡ Fun fact: I love playing, traveling, and farming because they fuel my creativity, adventure, and connection with nature.
 - 📫 How to reach me: **rezanulraz62@gmail.com**
 
